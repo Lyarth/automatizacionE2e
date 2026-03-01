@@ -1,0 +1,7 @@
+Como primera conclusion se da por ejecutada la prueba automatizada que consiste en hacer compra de dos productos los cuales se verifica
+que sean los que seleccionamos, que la suma de sus precios sea lo que la pagina indica y finalmente que el ticket tenga la data correcta
+del usuario.
+
+Como segunda conclusión se debe aclarar que por que el pc en la cual hice la autoamtizacion fue formateado, me vi obligado a descargar
+todo lo necesario para poder hacer la autoamtizacion y ya que tuve problemas con el driver descagandolo de manera automatica con el
+serenity.conf me veo obligado a descargar el driver de edge y usarlo de manera local
