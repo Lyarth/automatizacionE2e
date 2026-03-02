@@ -2,7 +2,6 @@ package com.co.screenplay.project.questions;
 
 import net.serenitybdd.screenplay.Actor;
 import net.serenitybdd.screenplay.Question;
-import net.serenitybdd.screenplay.ensure.Ensure;
 
 import static com.co.screenplay.project.userinterface.CartPage.*;
 

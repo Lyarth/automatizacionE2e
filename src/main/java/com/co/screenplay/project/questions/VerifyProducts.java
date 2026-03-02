@@ -1,23 +1,17 @@
 package com.co.screenplay.project.questions;
 
 import com.co.screenplay.project.models.Product;
-import com.co.screenplay.project.tasks.GoToEcommerce;
 import io.cucumber.datatable.DataTable;
-import net.serenitybdd.core.Serenity;
 import net.serenitybdd.screenplay.Actor;
 import net.serenitybdd.screenplay.Question;
-import net.serenitybdd.screenplay.Task;
-import net.serenitybdd.screenplay.Tasks;
 import net.serenitybdd.screenplay.actions.Click;
 import net.serenitybdd.screenplay.ensure.Ensure;
 import net.serenitybdd.screenplay.questions.Text;
-import org.checkerframework.checker.units.qual.C;
 
 import java.util.List;
 import java.util.Map;
 
 import static com.co.screenplay.project.userinterface.CartPage.*;
-import static net.serenitybdd.screenplay.matchers.WebElementStateMatchers.isVisible;
 
 public class VerifyProducts implements Question {
 
@@ -30,7 +24,7 @@ public class VerifyProducts implements Question {
 
     @Override
     public Object answeredBy(Actor actor) {
-        boolean result = false;
+        boolean result;
         List<Map<String, String>> a = data.asMaps(String.class, String.class);
         Product[] products = new Product[]{
                 new Product(

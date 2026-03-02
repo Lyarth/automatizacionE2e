@@ -5,8 +5,6 @@ import net.serenitybdd.screenplay.Task;
 import net.serenitybdd.screenplay.Tasks;
 import net.serenitybdd.screenplay.actions.Open;
 
-import static org.bouncycastle.asn1.cmp.PKIStatus.waiting;
-
 
 public class GoToEcommerce implements Task{
 

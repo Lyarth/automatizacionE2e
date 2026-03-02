@@ -2,15 +2,11 @@ package com.co.screenplay.project.tasks;
 
 import com.co.screenplay.project.models.UserInformation;
 import io.cucumber.datatable.DataTable;
-import net.serenitybdd.core.Serenity;
 import net.serenitybdd.screenplay.Actor;
 import net.serenitybdd.screenplay.Task;
 import net.serenitybdd.screenplay.Tasks;
 import net.serenitybdd.screenplay.actions.Click;
 import net.serenitybdd.screenplay.actions.Enter;
-import net.serenitybdd.screenplay.actions.Switch;
-
-import javax.xml.crypto.Data;
 import java.util.List;
 import java.util.Map;
 

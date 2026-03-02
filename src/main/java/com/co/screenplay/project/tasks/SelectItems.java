@@ -2,7 +2,6 @@ package com.co.screenplay.project.tasks;
 
 import com.co.screenplay.project.models.Product;
 import io.cucumber.datatable.DataTable;
-import net.serenitybdd.core.Serenity;
 import net.serenitybdd.screenplay.Actor;
 import net.serenitybdd.screenplay.Task;
 import net.serenitybdd.screenplay.Tasks;
